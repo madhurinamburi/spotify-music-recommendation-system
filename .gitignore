@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/spotify_dataset.csv
+data/clean_spotify.csv
